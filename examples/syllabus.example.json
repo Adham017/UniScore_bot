@@ -1,0 +1,30 @@
+{
+  "subjects": [
+    {
+      "code": "CS101",
+      "name": "Introduction to Programming",
+      "credits": 6,
+      "passing_score": 60,
+      "semester": "2026-Fall",
+      "components": [
+        { "name": "Attendance", "weight": 10 },
+        { "name": "Assignments", "weight": 20 },
+        { "name": "Midterm", "weight": 30 },
+        { "name": "Final", "weight": 40 }
+      ]
+    },
+    {
+      "code": "MATH201",
+      "name": "Linear Algebra",
+      "credits": 5,
+      "passing_score": 60,
+      "semester": "2026-Fall",
+      "components": [
+        { "name": "Quizzes", "weight": 15 },
+        { "name": "Independent work", "weight": 15 },
+        { "name": "Midterm", "weight": 30 },
+        { "name": "Final", "weight": 40 }
+      ]
+    }
+  ]
+}
